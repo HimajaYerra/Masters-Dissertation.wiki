@@ -1,3 +1,7 @@
+
+Audio data - it is the array of sound pressure amplitudes at a constant sample rate.
+
+Sample rate - 
 Time series data - It is the series of data points represented in a timely fashion. 
 
 Time series Analysis - These methods are used to study the behavior of time series data while, 
