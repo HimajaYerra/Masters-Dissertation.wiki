@@ -1,1 +1,16 @@
 Welcome to the Masters-Dissertation wiki!
+
+
+Used resources and links:
+
+For ARIMA Model Parameters:
+https://stats.stackexchange.com/questions/44992/what-are-the-values-p-d-q-in-arima
+
+ARIMA model steps
+https://medium.com/@josemarcialportilla/using-python-and-auto-arima-to-forecast-seasonal-time-series-90877adff03c
+
+ARIMA code Implementation
+http://www.statsmodels.org/dev/examples/notebooks/generated/tsa_arma_0.html
+
+Time-Series Data Basics
+https://arxiv.org/ftp/arxiv/papers/1302/1302.6613.pdf
