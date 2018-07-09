@@ -1,4 +1,4 @@
-#Attendees:
+# Attendees:
 
 Denitsa Velichkova
 (Pete) Yangjiangdai Pan
