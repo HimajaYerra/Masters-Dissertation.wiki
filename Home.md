@@ -14,3 +14,8 @@ http://www.statsmodels.org/dev/examples/notebooks/generated/tsa_arma_0.html
 
 Time-Series Data Basics
 https://arxiv.org/ftp/arxiv/papers/1302/1302.6613.pdf
+
+
+Plot Time series data by using sampling in pandas
+
+http://benalexkeen.com/resampling-time-series-data-with-pandas/
