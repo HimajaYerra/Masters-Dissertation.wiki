@@ -15,6 +15,10 @@ http://www.statsmodels.org/dev/examples/notebooks/generated/tsa_arma_0.html
 Time-Series Data Basics
 https://arxiv.org/ftp/arxiv/papers/1302/1302.6613.pdf
 
+implementing basic regression model using keras
+
+https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/
+
 
 Plot Time series data by using sampling in pandas
 
