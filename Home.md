@@ -15,6 +15,11 @@ http://www.statsmodels.org/dev/examples/notebooks/generated/tsa_arma_0.html
 Time-Series Data Basics
 https://arxiv.org/ftp/arxiv/papers/1302/1302.6613.pdf
 
+GAN using keras & tensorflow for image data
+https://towardsdatascience.com/gan-by-example-using-keras-on-tensorflow-backend-1a6d515a60d0
+
+CNN examples:
+https://www.tensorflow.org/tutorials/estimators/cnn
 implementing basic regression model using keras
 
 https://machinelearningmastery.com/regression-tutorial-keras-deep-learning-library-python/
