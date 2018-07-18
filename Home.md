@@ -34,3 +34,7 @@ http://benalexkeen.com/resampling-time-series-data-with-pandas/
 super cool tutorial for neural networks
 
 https://www.datacamp.com/community/tutorials/deep-learning-python?utm_campaignid=282465143&utm_adgroupid=1145691569132408&utm_device=c&utm_keyword=datacamp.com%2Fcommunity%2Ftutorials&utm_matchtype=b&utm_network=o&utm_adpostion={adposition}&utm_creative={creative}&utm_targetid=dat-2323405508474124:loc-188&utm_loc_interest_ms=&utm_loc_physical_ms=41949&msclkid=c701105e660f16cc662a4b111d6e3633&utm_source=bing&utm_medium=cpc&utm_campaign=DSA%20Courses%20%7C%20%20Tier%201%20BING&utm_term=datacamp.com%2Fcommunity%2Ftutorials&utm_content=Community%20Tutorials%20DSA#finetune
+
+Useful keras cheat sheet:
+
+https://www.datacamp.com/community/blog/keras-cheat-sheet
