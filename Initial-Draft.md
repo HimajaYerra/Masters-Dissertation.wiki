@@ -22,3 +22,5 @@ https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/
 
 For literature review - Wavenet paper explained in detail
 https://arxiv.org/abs/1611.09482
+Wavenet model implementation:
+https://github.com/usernaamee/keras-wavenet/blob/master/simple-generative-model.py
