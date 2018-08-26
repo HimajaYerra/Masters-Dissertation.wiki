@@ -43,3 +43,13 @@ https://www.datacamp.com/community/tutorials/deep-learning-python?utm_campaignid
 Useful keras cheat sheet:
 
 https://www.datacamp.com/community/blog/keras-cheat-sheet
+
+
+upload files from drive to colab notebook
+https://medium.freecodecamp.org/how-to-transfer-large-files-to-google-colab-and-remote-jupyter-notebooks-26ca252892fa
+
+time series - making it stationary
+http://dacatay.com/data-science/part-3-time-series-stationarity-python/
+
+SARIMAX model complete
+http://dacatay.com/data-science/part-4-time-series-prediction-arima-python/
