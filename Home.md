@@ -53,3 +53,6 @@ http://dacatay.com/data-science/part-3-time-series-stationarity-python/
 
 SARIMAX model complete
 http://dacatay.com/data-science/part-4-time-series-prediction-arima-python/
+
+arimax - multi variate time series arima
+http://barnesanalytics.com/analyzing-multivariate-time-series-using-arimax-in-python-with-statsmodels
