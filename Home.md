@@ -56,3 +56,6 @@ http://dacatay.com/data-science/part-4-time-series-prediction-arima-python/
 
 arimax - multi variate time series arima
 http://barnesanalytics.com/analyzing-multivariate-time-series-using-arimax-in-python-with-statsmodels
+
+to check granger causality results
+https://quant.stackexchange.com/questions/37504/how-to-use-statsmodels-granger-causality-test-to-measure-the-lag-between-two-ti
